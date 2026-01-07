@@ -1,0 +1,7 @@
+[
+{
+  "directory": "/home/qwerty/Escritorio/personal/programacion/C++/2025/FEM/CA1_template/build",
+  "command": "/usr/bin/c++ -DBOOST_NO_AUTO_PTR -DDEBUG -isystem /usr/lib/x86_64-linux-gnu/openmpi/include -isystem /usr/lib/x86_64-linux-gnu/openmpi/include/openmpi -isystem /usr/include/trilinos -isystem /usr/include/hdf5/openmpi -isystem /usr/include/scotch -isystem /usr/include/suitesparse -isystem /usr/include/petsc -isystem /usr/include/opencascade -isystem /usr/include/slepc -pedantic -fPIC -Wall -Wextra -Wmissing-braces -Woverloaded-virtual -Wpointer-arith -Wsign-compare -Wswitch -Wsynth -Wwrite-strings -Wno-placement-new -Wno-literal-suffix -Wno-psabi -Wno-class-memaccess -g -O2 -ffile-prefix-map=/build/deal.ii-9yO5i8/deal.ii-9.4.1=. -fstack-protector-strong -Wformat -Werror=format-security -Wdate-time -D_FORTIFY_SOURCE=2 -std=c++17 -Wno-nonnull-compare -Wno-address -Wno-unused-local-typedefs -O0 -ggdb -Wa,--compress-debug-sections -o CMakeFiles/main1.dir/main1.cc.o -c /home/qwerty/Escritorio/personal/programacion/C++/2025/FEM/CA1_template/main1.cc",
+  "file": "/home/qwerty/Escritorio/personal/programacion/C++/2025/FEM/CA1_template/main1.cc"
+}
+]

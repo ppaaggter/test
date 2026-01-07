@@ -1,0 +1,10 @@
+/home/qwerty/Escritorio/personal/programacion/C++/2025/FEM/CA1_template/build/CMakeFiles/main1.dir
+/home/qwerty/Escritorio/personal/programacion/C++/2025/FEM/CA1_template/build/CMakeFiles/run.dir
+/home/qwerty/Escritorio/personal/programacion/C++/2025/FEM/CA1_template/build/CMakeFiles/debug.dir
+/home/qwerty/Escritorio/personal/programacion/C++/2025/FEM/CA1_template/build/CMakeFiles/release.dir
+/home/qwerty/Escritorio/personal/programacion/C++/2025/FEM/CA1_template/build/CMakeFiles/runclean.dir
+/home/qwerty/Escritorio/personal/programacion/C++/2025/FEM/CA1_template/build/CMakeFiles/distclean.dir
+/home/qwerty/Escritorio/personal/programacion/C++/2025/FEM/CA1_template/build/CMakeFiles/strip_comments.dir
+/home/qwerty/Escritorio/personal/programacion/C++/2025/FEM/CA1_template/build/CMakeFiles/info.dir
+/home/qwerty/Escritorio/personal/programacion/C++/2025/FEM/CA1_template/build/CMakeFiles/edit_cache.dir
+/home/qwerty/Escritorio/personal/programacion/C++/2025/FEM/CA1_template/build/CMakeFiles/rebuild_cache.dir
